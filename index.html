@@ -208,7 +208,8 @@ section {
 .skill-card p { font-size: 0.85rem; color: var(--muted); font-weight: 300; line-height: 1.6; }
 
 /* PROJECTS */
-.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; }
+.project-group-title { margin: 42px 0 18px; font-family: var(--serif); font-size: 1.5rem; }
 .project-card {
   background: #fff;
   border: 1px solid var(--stone);
@@ -371,27 +372,21 @@ footer {
 <!-- STORY -->
 <section id="story">
   <p class="section-label">My journey</p>
-  <h2 class="section-title">Every step built something<br>I use today</h2>
-  <p class="section-desc">My path from English literature to applied computing isn't random — it's a story of discovering how technology can solve the operational problems I experienced firsthand.</p>
+  <h2 class="section-title">Experience and education</h2>
+  <p class="section-desc">My background spans business operations, process improvement, and applied computing.</p>
 
   <div class="timeline">
     <div class="timeline-item">
-      <p class="timeline-date">Keimyung University, South Korea</p>
-      <h3 class="timeline-role">Bachelor of Arts in English Language & Literature</h3>
-      <p class="timeline-place">Foundation in cross-cultural communication</p>
-      <p class="timeline-desc">Built strong communication skills across cultures — the foundation for everything that followed, including my work in international environments and now in New Zealand.</p>
+      <p class="timeline-date">Completed &middot; Christchurch, NZ</p>
+      <h3 class="timeline-role">Master of Applied Computing</h3>
+      <p class="timeline-place">Lincoln University, New Zealand</p>
+      <p class="timeline-desc">Completed the Master of Applied Computing at Lincoln University, with practical work in Python, SQL, and web application development.</p>
     </div>
     <div class="timeline-item">
-      <p class="timeline-date">2005 &mdash; Bournemouth, United Kingdom</p>
-      <h3 class="timeline-role">Marketing, PR & English Studies Certificate</h3>
-      <p class="timeline-place">M.L.S. International (British Council Accredited)</p>
-      <p class="timeline-desc">First international experience. Studied marketing and professional English communication in the UK, building global perspective.</p>
-    </div>
-    <div class="timeline-item">
-      <p class="timeline-date">2018 &mdash; 2022 &middot; South Korea</p>
-      <h3 class="timeline-role">Founder & Operations Manager</h3>
-      <p class="timeline-place">Yoga Studio</p>
-      <p class="timeline-desc">Built a business from the ground up. Managed scheduling, client records, finances, and daily operations. This is where I first felt the pain of repetitive manual work — and started thinking about better systems.</p>
+      <p class="timeline-date">Internship &middot; Canterbury, NZ</p>
+      <h3 class="timeline-role">Business Process Mapping Intern</h3>
+      <p class="timeline-place">Selwyn District Council</p>
+      <p class="timeline-desc">Developed a process mapping framework, documentation standards, a taxonomy, and training materials to help teams document their work consistently.</p>
     </div>
     <div class="timeline-item">
       <p class="timeline-date">2023 &mdash; 2024</p>
@@ -400,10 +395,22 @@ footer {
       <p class="timeline-desc">Worked in a highly regulated environment where data accuracy and strict procedures were critical. Strengthened my attention to detail and bilingual communication.</p>
     </div>
     <div class="timeline-item">
-      <p class="timeline-date">2024 &mdash; Present &middot; Christchurch, NZ</p>
-      <h3 class="timeline-role">Master of Applied Computing</h3>
-      <p class="timeline-place">Lincoln University, New Zealand</p>
-      <p class="timeline-desc">Now bringing it all together — learning Flask, Python, SQL, and Agile/SCRUM to build the practical solutions I always wished I had. Microsoft AI-900 certified.</p>
+      <p class="timeline-date">2018 &mdash; 2022 &middot; South Korea</p>
+      <h3 class="timeline-role">Founder & Operations Manager</h3>
+      <p class="timeline-place">Yoga Studio</p>
+      <p class="timeline-desc">Built a business from the ground up. Managed scheduling, client records, finances, and daily operations. This is where I first felt the pain of repetitive manual work — and started thinking about better systems.</p>
+    </div>
+    <div class="timeline-item">
+      <p class="timeline-date">2005 &mdash; Bournemouth, United Kingdom</p>
+      <h3 class="timeline-role">Marketing, PR & English Studies Certificate</h3>
+      <p class="timeline-place">M.L.S. International (British Council Accredited)</p>
+      <p class="timeline-desc">First international experience. Studied marketing and professional English communication in the UK, building global perspective.</p>
+    </div>
+    <div class="timeline-item">
+      <p class="timeline-date">Keimyung University, South Korea</p>
+      <h3 class="timeline-role">Bachelor of Arts in English Language & Literature</h3>
+      <p class="timeline-place">Foundation in cross-cultural communication</p>
+      <p class="timeline-desc">Built strong communication skills across cultures — the foundation for everything that followed, including my work in international environments and now in New Zealand.</p>
     </div>
   </div>
 </section>
@@ -411,31 +418,29 @@ footer {
 <!-- SKILLS (ORIGINAL 4 + 2 NEW CARDS) -->
 <section id="skills">
   <p class="section-label">What I bring</p>
-  <h2 class="section-title">Technical skills meet<br>real-world experience</h2>
-  <p class="section-desc">My unique combination: I understand the user's pain because I've been the user — and now I have the tools to fix it.</p>
+  <h2 class="section-title">Skills</h2>
 
   <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon">&#9638;</div>
+      <h3>Data Analysis &amp; Automation</h3>
+      <p>SQL, PostgreSQL, Python, pandas, Excel, and Power BI for data quality checks, exploratory analysis, and operational reporting.</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">&#9733;</div>
+      <h3>Process Improvement</h3>
+      <p>Process mapping, documentation standards, stakeholder collaboration, and Agile delivery.</p>
+    </div>
     <div class="skill-card">
       <div class="skill-icon">&lt;/&gt;</div>
       <h3>Development</h3>
       <p>Python, Flask, HTML/CSS, JavaScript, Git & GitHub. Building full-stack web applications with clean, documented code.</p>
     </div>
     <div class="skill-card">
-      <div class="skill-icon">&#9638;</div>
-      <h3>Data & Automation</h3>
-      <p>SQL/MySQL, PostgreSQL, Excel/Google Sheets, pandas. Cleaning messy data, automating repetitive tasks, building reliable pipelines.</p>
-    </div>
-    <div class="skill-card">
       <div class="skill-icon">&#9881;</div>
       <h3>AI & Cloud</h3>
       <p>Microsoft Azure AI Fundamentals (AI-900) certified. Understanding of AI/ML concepts, prompt engineering, and cloud architecture.</p>
     </div>
-    <div class="skill-card">
-      <div class="skill-icon">&#9733;</div>
-      <h3>Process & Methodology</h3>
-      <p>Agile/SCRUM, sprint planning, user story delivery. Turning complex requirements into working features on schedule.</p>
-    </div>
-    <!-- 2 NEW CARDS ADDED -->
     <div class="skill-card">
       <div class="skill-icon">&#127760;</div>
       <h3>Languages & Communication</h3>
@@ -451,10 +456,7 @@ footer {
 
 <!-- PROJECTS -->
 <section id="projects">
-  <p class="section-label">Portfolio</p>
   <h2 class="section-title">Selected projects</h2>
-  <p class="section-desc">Recent work in data analysis, application development, and web design.</p>
-
   <div class="projects-grid">
     <div class="project-card">
       <div class="project-thumb t1" aria-hidden="true">&#128202;</div>
@@ -473,6 +475,20 @@ footer {
     </div>
 
     <div class="project-card">
+      <div class="project-thumb t2" aria-hidden="true">&#128200;</div>
+      <div class="project-body">
+        <h3>Operational Reporting Automation Dashboard</h3>
+        <p>An Excel-to-Power BI workflow that uses Python to clean request data and track workload, late requests, and average completion time.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Power BI</span>
+        </div>
+        <a class="project-link" href="https://github.com/Hye-Park-1166465/operational-reporting-automation-dashboard">View the dashboard project on GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
       <div class="project-thumb t4" aria-hidden="true">&#127891;</div>
       <div class="project-body">
         <h3>Education Agency Website Prototype</h3>
@@ -486,7 +502,10 @@ footer {
         <a class="project-link" href="https://github.com/Hye-Park-1166465/education-agency-website">View the website prototype on GitHub</a>
       </div>
     </div>
+  </div>
 
+  <h3 class="project-group-title">Additional projects</h3>
+  <div class="projects-grid">
     <div class="project-card">
       <div class="project-thumb t1">&#128477;</div>
       <div class="project-body">
