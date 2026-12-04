@@ -208,6 +208,58 @@ section {
 .skill-card p { font-size: 0.85rem; color: var(--muted); font-weight: 300; line-height: 1.6; }
 
 /* PROJECTS */
+#projects { scroll-margin-top: 66px; }
+.featured-work {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+.case-study { border-radius: 22px; padding: clamp(22px, 4vw, 42px); }
+.case-study h3 { font-family: var(--serif); line-height: 1.12; font-weight: 400; }
+.case-study p { line-height: 1.55; }
+.case-study .case-type { font-size: .82rem; font-weight: 600; margin-bottom: 14px; }
+.case-study-lead {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  background: #173c34;
+  color: #f7f8ef;
+}
+.case-study-lead .case-type { color: #c3e0ce; }
+.case-study-lead h3 { font-size: clamp(2rem, 4.5vw, 3.45rem); margin-bottom: 18px; }
+.case-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: inherit;
+  font-weight: 600;
+  margin-top: 24px;
+  text-underline-offset: 4px;
+}
+.case-link:hover { text-decoration-thickness: 2px; }
+.case-link:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.case-figure { padding: clamp(18px, 3vw, 28px); margin: 0; background: #234c42; border: 1px solid #668980; border-radius: 16px; }
+.case-figure figcaption { font-weight: 600; margin-bottom: 18px; }
+.price-row + .price-row { margin-top: 14px; }
+.price-row > div:first-child { display: flex; justify-content: space-between; gap: 10px; font-size: .88rem; }
+.price-row strong { white-space: nowrap; }
+.price-track { margin-top: 6px; height: 8px; background: #42685e; border-radius: 8px; }
+.price-track span { display: block; height: 100%; background: #b1d9c6; border-radius: inherit; }
+.price-row + .price-row .price-track span { background: #eed69e; }
+.case-figure p { font-size: .78rem; color: #d7e8e1; margin-top: 16px; }
+.case-study-support { display: flex; flex-direction: column; align-items: flex-start; }
+.case-study-support h3 { font-size: clamp(1.65rem, 3vw, 2.5rem); margin-bottom: 12px; }
+.case-reporting { background: #e3eee9; }
+.case-education { background: #f0e9dc; }
+.case-workflow { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 0; padding: 0; }
+.case-workflow li { border: 1px solid #687970; padding: 3px 9px; border-radius: 8px; font-size: .78rem; }
+.case-study-support .case-link { margin-top: auto; padding-top: 22px; }
+@media (max-width: 760px) {
+  .featured-work, .case-study-lead { grid-template-columns: minmax(0, 1fr); }
+}
 .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; }
 .project-group-title { margin: 42px 0 18px; font-family: var(--serif); font-size: 1.5rem; }
 .project-card {
@@ -336,8 +388,8 @@ footer {
 <section class="hero">
   <div class="hero-content">
     <span class="hero-label">Data Analysis &bull; Data Quality &bull; Process Improvement</span>
-    <h1>Turning real-world<br>operations into<br><em>smarter systems</em></h1>
-    <p>Master of Applied Computing graduate from Lincoln University. I use data and clear processes to improve how organisations work.</p>
+    <h1>I turn messy data into<br><em>clearer decisions.</em></h1>
+    <p>I’m Hyejin Park, a Lincoln University Master of Applied Computing graduate with a background in business operations. My work spans data quality, operational reporting, and process mapping.</p>
     <div class="hero-cta">
       <a href="#projects" class="btn btn-primary">
         <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
@@ -370,6 +422,95 @@ footer {
 </section>
 
 <!-- STORY -->
+<section id="projects">
+  <h2 class="section-title">Selected work</h2>
+  <div class="featured-work">
+    <article class="case-study case-study-lead">
+      <div class="case-copy">
+        <p class="case-type">Market analysis · App in development</p>
+        <h3>What does a night on Airbnb cost across New Zealand?</h3>
+        <p>I checked pricing coverage and compared regional medians across 51,658 listings. The analysis is the basis for an AI-assisted decision-support app in development.</p>
+        <a class="case-link" href="https://github.com/Hye-Park-1166465/nz-airbnb-decision-support">Explore the analysis and code <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="case-figure">
+        <figcaption>Median nightly listing price</figcaption>
+        <div class="price-row">
+          <div><span>New Zealand</span><strong>NZ$282</strong></div>
+          <div class="price-track" aria-hidden="true"><span style="width: 52.42%"></span></div>
+        </div>
+        <div class="price-row">
+          <div><span>Queenstown-Lakes District</span><strong>NZ$538</strong></div>
+          <div class="price-track" aria-hidden="true"><span style="width: 100%"></span></div>
+        </div>
+        <p>Inside Airbnb · September 2026. Prices exclude listings missing a price (10.57%). Regional comparisons require at least 100 valid prices.</p>
+      </figure>
+    </article>
+    <article class="case-study case-study-support case-reporting">
+      <p class="case-type">Operational reporting</p>
+      <h3>From request records to a Power BI dashboard</h3>
+      <p>I built a workflow that cleans Excel extracts with Python so teams can review overdue requests, workload, and average completion time in one dashboard.</p>
+      <ol class="case-workflow" aria-label="Reporting workflow">
+        <li>Excel records</li><li>Python cleanup</li><li>Power BI</li>
+      </ol>
+      <a class="case-link" href="https://github.com/Hye-Park-1166465/operational-reporting-automation-dashboard">View the dashboard project <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="case-study case-study-support case-education">
+      <p class="case-type">Web design · Prototype</p>
+      <h3>Helping students plan a New Zealand study consultation</h3>
+      <p>I built a responsive website prototype that brings study programmes, common questions, and consultation preparation together.</p>
+      <ul class="case-workflow" aria-label="Prototype features">
+        <li>Programme tabs</li><li>FAQs</li><li>Consultation planner</li>
+      </ul>
+      <a class="case-link" href="https://github.com/Hye-Park-1166465/education-agency-website">View the website prototype <span aria-hidden="true">↗</span></a>
+    </article>
+  </div>
+
+  <h3 class="project-group-title">Additional projects</h3>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-thumb t1">&#128477;</div>
+      <div class="project-body">
+        <h3>Pest Management Web App</h3>
+        <p>Full-stack Flask application built in a 5-person SCRUM team at Lincoln University. CRUD operations for trap lines, traps, and operator assignments with role-based access control.</p>
+        <div class="project-tags">
+          <span class="tag">Flask</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">SCRUM</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">Git</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb t2">&#128202;</div>
+      <div class="project-body">
+        <h3>Data Cleaning Automation</h3>
+        <p>Python tool that takes messy CSV/Excel files and automatically removes duplicates, standardises formats, and generates clean reports. Built from real operational pain points.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">pandas</span>
+          <span class="tag">Automation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb t3">&#129302;</div>
+      <div class="project-body">
+        <h3>Council Info AI Chatbot</h3>
+        <p>AI-powered chatbot that answers citizen questions using council FAQ data. Demonstrates practical application of AI-900 knowledge with a user-friendly Flask interface.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">AI API</span>
+          <span class="tag">Flask</span>
+          <span class="tag">NLP</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="story">
   <p class="section-label">My journey</p>
   <h2 class="section-title">Experience and education</h2>
@@ -455,101 +596,6 @@ footer {
 </section>
 
 <!-- PROJECTS -->
-<section id="projects">
-  <h2 class="section-title">Selected projects</h2>
-  <div class="projects-grid">
-    <div class="project-card">
-      <div class="project-thumb t1" aria-hidden="true">&#128202;</div>
-      <div class="project-body">
-        <h3>New Zealand Airbnb Data Analysis &amp; AI App</h3>
-        <p>Using 51,658 New Zealand Airbnb listings to check data quality and compare nightly prices, room types, and regional markets. I’m developing an AI-assisted decision-support app to help users explore the analysis and compare locations.</p>
-        <div class="project-tags">
-          <span class="tag">In progress</span>
-          <span class="tag">SQL</span>
-          <span class="tag">PostgreSQL</span>
-          <span class="tag">Python</span>
-          <span class="tag">pandas</span>
-        </div>
-        <a class="project-link" href="https://github.com/Hye-Park-1166465/nz-airbnb-decision-support">View the Airbnb analysis on GitHub</a>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-thumb t2" aria-hidden="true">&#128200;</div>
-      <div class="project-body">
-        <h3>Operational Reporting Automation Dashboard</h3>
-        <p>An Excel-to-Power BI workflow that uses Python to clean request data and track workload, late requests, and average completion time.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">Excel</span>
-          <span class="tag">Power BI</span>
-        </div>
-        <a class="project-link" href="https://github.com/Hye-Park-1166465/operational-reporting-automation-dashboard">View the dashboard project on GitHub</a>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-thumb t4" aria-hidden="true">&#127891;</div>
-      <div class="project-body">
-        <h3>Education Agency Website Prototype</h3>
-        <p>A responsive website introducing study options in New Zealand. It includes interactive programme tabs, FAQs, and a planner that helps prospective students prepare for a consultation.</p>
-        <div class="project-tags">
-          <span class="tag">Prototype</span>
-          <span class="tag">HTML</span>
-          <span class="tag">CSS</span>
-          <span class="tag">JavaScript</span>
-        </div>
-        <a class="project-link" href="https://github.com/Hye-Park-1166465/education-agency-website">View the website prototype on GitHub</a>
-      </div>
-    </div>
-  </div>
-
-  <h3 class="project-group-title">Additional projects</h3>
-  <div class="projects-grid">
-    <div class="project-card">
-      <div class="project-thumb t1">&#128477;</div>
-      <div class="project-body">
-        <h3>Pest Management Web App</h3>
-        <p>Full-stack Flask application built in a 5-person SCRUM team at Lincoln University. CRUD operations for trap lines, traps, and operator assignments with role-based access control.</p>
-        <div class="project-tags">
-          <span class="tag">Flask</span>
-          <span class="tag">MySQL</span>
-          <span class="tag">SCRUM</span>
-          <span class="tag">Bootstrap</span>
-          <span class="tag">Git</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-thumb t2">&#128202;</div>
-      <div class="project-body">
-        <h3>Data Cleaning Automation</h3>
-        <p>Python tool that takes messy CSV/Excel files and automatically removes duplicates, standardises formats, and generates clean reports. Built from real operational pain points.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">pandas</span>
-          <span class="tag">Automation</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-thumb t3">&#129302;</div>
-      <div class="project-body">
-        <h3>Council Info AI Chatbot</h3>
-        <p>AI-powered chatbot that answers citizen questions using council FAQ data. Demonstrates practical application of AI-900 knowledge with a user-friendly Flask interface.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">AI API</span>
-          <span class="tag">Flask</span>
-          <span class="tag">NLP</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- VOLUNTEER -->
 <section id="volunteer">
   <p class="section-label">Community</p>
