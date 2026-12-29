@@ -153,7 +153,9 @@ section {
 }
 
 /* STORY TIMELINE */
-.timeline { position: relative; padding-left: 40px; }
+#story { padding-bottom: 36px; }
+#education { padding-top: 36px; }
+.timeline { margin-top: 32px; position: relative; padding-left: 40px; }
 .timeline::before {
   content: '';
   position: absolute; left: 8px; top: 12px; bottom: 12px;
@@ -310,7 +312,8 @@ section[id] { scroll-margin-top: 90px; }
     <a href="#" class="logo">Hyejin (Sage) Park</a>
     <ul class="nav-links">
       <li><a href="about.html">About</a></li>
-      <li><a href="#story">Story</a></li>
+      <li><a href="#story">Experience</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -386,10 +389,7 @@ section[id] { scroll-margin-top: 90px; }
 </section>
 
 <section id="story">
-  <p class="section-label">My journey</p>
-  <h2 class="section-title">Experience and education</h2>
-  <p class="section-desc">My background spans digital marketing, airline reservations and applied computing.</p>
-
+  <h2 class="section-title">Professional Experience</h2>
   <div class="timeline">
     <div class="timeline-item">
       <p class="timeline-date">Jul–Oct 2026 &middot; Canterbury, NZ</p>
@@ -415,6 +415,12 @@ section[id] { scroll-margin-top: 90px; }
       <p class="timeline-place">Yoga Studio</p>
       <p class="timeline-desc">I managed 20 weekly classes and introduced a booking system when demand exceeded capacity. My Naver blog recorded 19,643 visits across 333 posts.</p>
     </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="timeline">
     <div class="timeline-item">
       <p class="timeline-date">Nov 2026 &middot; Christchurch, NZ</p>
       <h3 class="timeline-role">Master of Applied Computing</h3>
