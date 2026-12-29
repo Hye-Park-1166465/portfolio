@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pest Management Web App | Hyejin Park</title><link rel="stylesheet" href="walkthrough.css"><main><a href="index.html#projects">← Hyejin Park · Portfolio</a><header>Interactive walkthrough · Illustrative demo of the original project</header><small>Lincoln University · Five-person Scrum team</small>
+<h1>Pest Management Web App</h1>
+<p>Field staff tracked predator traps manually. Our team built a Flask application to keep trap lines, individual traps and operator assignments together.</p>
+<section><small>Sample records · Local changes only</small><h2>Assign a field operator</h2>
+<p>Choose a trap and change its operator. Switch between traps to check the saved assignments.</p>
+<form><label>Trap line / trap<select id="trap"><option>North Ridge / NR-01</option><option>North Ridge / NR-02</option><option>River Walk / RW-01</option></select></label>
+<label>Operator<select id="op" required><option value="">Choose an operator</option><option>Alex</option><option>Sam</option><option>Jordan</option></select></label>
+<button>Save assignment</button></form><output aria-live="polite"></output></section>
+<h2>My contribution</h2><p>I implemented record creation, viewing, editing and deletion for trap lines, traps and assignments. Role-based access controlled who could make changes. Form validation and error handling helped staff correct invalid entries.</p>
+<p>We planned work in sprints, discussed progress in daily stand-ups and used Git to coordinate changes.</p>
+<script>
+const records=['Alex','Sam','Jordan'], trap=document.querySelector('#trap'), op=document.querySelector('#op');
+function show(){op.value=records[trap.selectedIndex];document.querySelector('output').textContent=trap.value+' · Assigned to '+op.value}
+trap.onchange=show;document.querySelector('form').onsubmit=e=>{e.preventDefault();records[trap.selectedIndex]=op.value;show()};show()
+</script></main></html>

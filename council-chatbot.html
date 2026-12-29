@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Council Info AI Chatbot | Hyejin Park</title><link rel="stylesheet" href="walkthrough.css"><main><a href="index.html#projects">← Hyejin Park · Portfolio</a><header>Interactive walkthrough · Illustrative demo of the original project</header><small>Python · Flask · NLP · AI API</small>
+<h1>Council Info AI Chatbot</h1>
+<p>Residents may know what they need to do without knowing which council service handles it. This project uses council FAQ data to answer everyday questions through a Flask chat interface.</p>
+<section><small>Sample conversation · Scripted answers</small><h2>Try a resident’s question</h2>
+<p>Choose a question to see how an FAQ can guide the next step. These examples are fictional and do not represent council advice.</p>
+<button>My bin was missed. What now?</button>
+<button>How do I report a broken streetlight?</button>
+<button>Where can I find my rates reference?</button>
+<output aria-live="polite"></output></section>
+<h2>How the project works</h2><p>The Flask interface accepts a question in everyday language. The application uses an AI API and council FAQ content to generate an answer, then displays the response in the chat.</p>
+<script>
+const replies=['Check the collection calendar for holiday changes. If collection was due today, use the missed collection form and select your bin type.','Open the streetlight fault form. Include the pole number if visible, or the nearest intersection.','Look for the reference number near the top of your rates notice. Keep the number private.'];
+document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{document.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelector('output').textContent=replies[i]});document.querySelector('button').click()
+</script></main></html>

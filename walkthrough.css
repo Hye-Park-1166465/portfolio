@@ -1,0 +1,11 @@
+body {background:#faf9f6;color:#20312f;font:17px/1.6 system-ui,sans-serif}
+main {max-width:720px;margin:3rem auto 6rem;padding:0 5%}
+a,small,header {color:#265f56}
+header {margin:3rem 0 1rem;border-top:1px solid #ccc;padding-top:1rem;font-size:.88rem}
+small {font-weight:650}
+h1,h2 {font:normal clamp(2.4rem,6vw,4rem)/1.08 Georgia,serif;margin:1rem 0}
+h2 {font-size:1.85rem}
+section {background:white;padding:clamp(1rem,4vw,2rem);border:1px solid #ddd;border-radius:16px;margin:2rem 0}
+button,select {display:block;background:white;color:#23584f;border:1px solid #59857d;padding:.7rem;border-radius:8px;font:inherit;width:100%;cursor:pointer;margin:.4rem 0 1rem;text-align:left}
+button:hover,button[aria-pressed=true],form button {background:#255f55;color:white}
+output {display:block;padding:1rem;background:#edf3ee;border-left:3px solid #2e6b62}
